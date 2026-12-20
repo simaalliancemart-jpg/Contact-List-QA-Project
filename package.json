@@ -1,0 +1,31 @@
+{
+  "name": "contact-list-qa-project",
+  "version": "1.0.0",
+  "description": "QA Engineering Portfolio Project using Playwright, JavaScript, UI Testing, API Testing, and GitHub Actions.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/simaalliancemart-jpg/Contact-List-QA-Project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/simaalliancemart-jpg/Contact-List-QA-Project/issues"
+  },
+  "homepage": "https://github.com/simaalliancemart-jpg/Contact-List-QA-Project#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
