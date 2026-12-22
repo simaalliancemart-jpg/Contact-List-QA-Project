@@ -37,11 +37,11 @@ await expect(page.locator('#firstName')).toHaveValue('UpdatedUI');
 await page.locator('#submit').click();
 
 
+
 /// Step 8: Verify Successful Update
 await expect(page).toHaveURL(/contactDetails/);
 
 await expect(page.locator('#firstName')).toHaveText('UpdatedUI');
-
 await expect(page.locator('#lastName')).toHaveText('Tester');
 
 });
