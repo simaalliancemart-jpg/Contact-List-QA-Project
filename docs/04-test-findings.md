@@ -1,4 +1,4 @@
-# Bug Report Documentation
+# Test Findings Documentation
 
 **Project Name:** Contact List App
 
@@ -10,11 +10,11 @@ The purpose of this document is to record and track bugs identified during manua
 ### 1.2 Scope
 This document covers bugs related to the Registration, Login, Contact Management, UI, and API functionalities.
 
-### 1.3 Bug Report Format
-Each bug report includes the following information:
+### 1.3  Test Finding Format
+Each test finding includes the following information:
 
-- Bug ID
-- Bug Title
+- Finding ID
+- Finding Title
 - Module
 - Environment
 - Preconditions
@@ -32,8 +32,8 @@ Each bug report includes the following information:
 
 | Field | Details |
 |---|---|
-| Bug ID | BUG-001 |
-| Bug Title | Invalid email format validation |
+| Finding ID | TF-001 |
+| Finding Title | Invalid email format validation |
 | Module | Registration / Contact API |
 | Environment | Windows 11, Chrome, Contact List App API |
 | Preconditions | API endpoint is accessible |
@@ -49,8 +49,8 @@ Each bug report includes the following information:
 
 | Field | Details |
 |---|---|
-| Bug ID | BUG-002 |
-| Bug Title | Unauthorized API access validation |
+| Finding ID | TF-002 |
+| Finding Title | Unauthorized API access validation |
 | Module | Contact API |
 | Environment | Windows 11, Postman, Contact List App API |
 | Preconditions | No valid Bearer Token is provided |
