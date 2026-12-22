@@ -1,11 +1,10 @@
 # Contact-List-QA-Project
+
 QA Engineering Portfolio Project using Playwright, JavaScript, UI Testing, API Testing, and GitHub Actions.
 
-# Contact List QA Project
+## Project Overview
 
 A complete AI-driven Quality Assurance (QA) project focused on manual testing, API testing, UI automation, and CI/CD using Playwright.
-
-## Project Overview
 
 This project demonstrates a practical QA workflow for the Contact List Application. It includes requirement analysis, test planning, test case design, manual testing, API automation, UI automation, test reporting, and GitHub Actions integration.
 
@@ -74,6 +73,7 @@ Contact-List-QA-Project/
 ├── AGENTS.md
 ├── package.json
 └── playwright.config.js
+```
 
 ## Test Execution Results
 
@@ -83,10 +83,10 @@ Contact-List-QA-Project/
 | UI Automation | 5 | 5 | 0 |
 | **Overall** | **13** | **13** | **0** |
 
-- Overall Automation Pass Rate: 100%
-- Test Framework: Playwright
-- CI/CD: GitHub Actions
-- Execution Report: Available in the GitHub Actions workflow artifacts.
+- **Overall Automation Pass Rate:** 100%
+- **Test Framework:** Playwright
+- **CI/CD:** GitHub Actions
+- **Execution Report:** Available in the GitHub Actions workflow artifacts.
 
 ## Project Documentation
 
@@ -106,12 +106,15 @@ Detailed project documents are available in the `docs/` directory:
 4. Install Playwright Chromium.
 5. Run the tests.
 
-Commands:
+**Commands:**
 
 ```bash
 npm install
 npx playwright install chromium
 npx playwright test
+```
+
+**Note:** Never commit your `.env` file or expose credentials and API tokens.
 
 ## Key QA Skills Demonstrated
 
