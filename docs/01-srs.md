@@ -241,3 +241,26 @@ The Contact List App will be considered acceptable when:
 This SRS document defines the functional, API, and non-functional requirements of the Contact List App.
 
 It will serve as a reference for test planning, test case design, manual testing, API automation, UI automation, and overall quality assurance activities.
+
+## 9. Change History
+
+| Version | Date | Description | Status |
+|---|---|---|---|
+| 1.0 | 23 December 2026 | Initial SRS containing 25 functional requirements, 8 API requirements, and 10 non-functional requirements. | Initial |
+| 1.1 | 23 December 2026 | SRS review findings and requirement clarifications. Refer to the AI review log for individual findings and decisions. | Review |
+| 1.2 | 23 December 2026 | Updated verification history based on Chrome DevTools observations. Confirmed HTTP methods and response codes for contact creation, update, and deletion; confirmed JSON Array response, `_id` and `owner` fields, Bearer Authorization header, and logout route protection. | Verified observations |
+
+### Version 1.2 — Verification Notes
+
+The following observations were added based on actual browser and Network tab testing:
+
+1. `GET /contacts` returned HTTP 200 and a JSON Array.
+2. `GET /contacts/{id}` returned HTTP 200.
+3. `POST /contacts` returned HTTP 201 Created.
+4. `PUT /contacts/{id}` returned HTTP 200 OK.
+5. `DELETE /contacts/{id}` returned HTTP 200 OK with `Contact deleted`.
+6. Contact List requests included an Authorization Bearer header.
+7. After logout, accessing the Contact List URL redirected the user to the Login Page.
+8. The update response contained null values for fields omitted from the update payload. Further investigation is required to determine the exact update behavior.
+
+**Note:** These are observed test results. They do not imply that all requirements have been fully validated.
